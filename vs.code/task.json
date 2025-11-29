@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar Detective Quest",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "detective.c",
+                "-o",
+                "output/detective.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
+
